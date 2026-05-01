@@ -1,5 +1,5 @@
 // 🌍 BACKEND BASE URL (⬅️ SIRF ISKO CHANGE KARNA HAI)
-const BASE_URL = "http://localhost:3000";
+const BASE_URL = "https://weather-backend-ruti.onrender.com/api";
 // 👉 Deploy ke baad yaha apna Render link daal dena
 // Example: https://weather-backend.onrender.com
 
