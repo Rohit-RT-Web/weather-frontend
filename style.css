@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #eef2f7;
+}
+
+/* CENTER */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* MAIN CARD */
+.card {
+  width: 950px;
+  background: #e4ebf3;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(90deg, #4a6cf7, #6a85ff);
+  color: white;
+  text-align: center;
+  padding: 16px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* LAYOUT */
+.content {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* LEFT PANEL */
+.left {
+  width: 30%;
+}
+
+.left label {
+  font-size: 14px;
+  color: #333;
+}
+
+.left input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.left input:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 5px rgba(74, 108, 247, 0.3);
+}
+
+/* BUTTONS */
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.primary {
+  background: #4a6cf7;
+  color: white;
+}
+
+.primary:hover {
+  background: #3b5be0;
+}
+
+.secondary {
+  background: #6c757d;
+  color: white;
+}
+
+.secondary:hover {
+  background: #5a6268;
+}
+
+.divider {
+  text-align: center;
+  margin: 10px 0;
+  color: #555;
+}
+
+/* RIGHT PANEL */
+.right {
+  width: 70%;
+}
+
+/* WEATHER BOX */
+.weather-box {
+  background: linear-gradient(90deg, #4a6cf7, #6a85ff);
+  color: white;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.weather-box h2 {
+  margin-bottom: 5px;
+}
+
+.icon-box {
+  text-align: center;
+}
+
+.icon-box img {
+  width: 65px;
+}
+
+.icon-box p {
+  font-size: 14px;
+}
+
+/* FORECAST */
+.forecast {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.forecast-card {
+  flex: 1;
+  background: #6c757d;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.forecast-card:hover {
+  transform: translateY(-5px);
+  background: #5a6268;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .forecast {
+    flex-wrap: wrap;
+  }
+}
