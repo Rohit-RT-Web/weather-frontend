@@ -1,7 +1,5 @@
-// 🌍 BACKEND BASE URL (⬅️ SIRF ISKO CHANGE KARNA HAI)
-const BASE_URL = "https://weather-backend-ruti.onrender.com/api";
-// 👉 Deploy ke baad yaha apna Render link daal dena
-// Example: https://weather-backend.onrender.com
+// 🌍 BACKEND BASE URL (⬅️ SIRF DOMAIN DAALNA HAI)
+const BASE_URL = "https://weather-backend-ruti.onrender.com";
 
 // 🌤 ICON FUNCTION
 function getWeatherIcon(condition) {
@@ -54,6 +52,7 @@ async function getWeather() {
     const iconUrl = getWeatherIcon(data.weather[0].main);
     document.getElementById("icon").src = iconUrl;
 
+    // 📊 Forecast call
     getForecast(city);
   } catch (error) {
     console.log(error);
@@ -70,7 +69,10 @@ async function getForecast(city) {
     const forecast = document.getElementById("forecast");
     forecast.innerHTML = "";
 
-    if (!data || !data.list) return;
+    if (!data || !data.list) {
+      forecast.innerHTML = "<p>No forecast data</p>";
+      return;
+    }
 
     for (let i = 0; i < data.list.length; i += 8) {
       const d = data.list[i];
